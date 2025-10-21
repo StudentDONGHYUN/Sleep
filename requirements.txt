@@ -1,0 +1,45 @@
+# pip install -r requirements.txt
+
+# Base requirements for the drowsiness detection system
+
+# Core scientific computing and image processing
+numpy
+opencv-python
+scipy
+
+# Deep Learning Framework
+torch
+torchvision
+
+# OpenVINO (Intel 딥러닝 추론 엔진)
+openvino
+openvino-dev
+
+# GUI Framework
+#PyQt5
+
+# Facial Landmark and Analysis Libraries
+dlib
+mediapipe
+
+# Optional, for drawing text on images
+imutils
+
+# Logging -------------------------------------
+tensorboard>=2.4.1
+# wandb
+
+# Plotting ------------------------------------
+pandas>=1.1.4
+seaborn>=0.11.0
+matplotlib
+
+# Image Processing ------------------------------------
+pillow
+
+# HTTP Requests ------------------------------------
+requests
+
+tqdm
+
+thop  # FLOPs computation
